@@ -1,4 +1,4 @@
-# Sobre o Sistema
+# Proposta do Sistema
 
 ## Introdução
 
