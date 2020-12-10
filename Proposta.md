@@ -2,7 +2,7 @@
 
 O sistema aqui desenvolvido é um trabalho escolar da disciplina Programação Web 4, do curso de Análise e Desenvolvimento de Sistemas, do Instituto Federal de São Paulo (IFSP) e está sendo desenvolvido pelo aluno José Paulo Bocelli Júnior.
 
-## A proposta do trabalho
+## Proposta do trabalho
 
 Segundo especificação feita pelo professor, o sistema deve ser desenvolvido usando Node.js para o backend e a biblioteca React para o frontend. O trabalho será entre em duas partes; a primeira é o backend, seguindo os requisitos:
 
