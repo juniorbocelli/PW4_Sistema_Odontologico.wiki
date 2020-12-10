@@ -1,5 +1,3 @@
-# Proposta do Sistema
-
 ## Introdução
 
 O sistema aqui desenvolvido é um trabalho escolar da disciplina Programação Web 4, do curso de Análise e Desenvolvimento de Sistemas, do Instituto Federal de São Paulo (IFSP) e está sendo desenvolvido pelo aluno José Paulo Bocelli Júnior.
