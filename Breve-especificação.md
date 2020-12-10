@@ -4,3 +4,41 @@ O sistema é um serviço online para administrar um escritório odontológico. E
 
 * É desejável a possibilidade de confirmar ou cancelar uma consulta por e-mail;
 * É desejável que o cliente seja avisado por notificação horas antes da consulta marcada, para evitar atrasos.
+
+## Resumo dos requisitos
+
+**RF1**: O sistema deve ser acessado através de um navegador web;
+
+**RF2**: O sistema deve permitir a criação de dois usuários por Escritório, um usuário Auxiliar e um usuário Dentista;
+
+**RF3**: O usuário Auxiliar deve ser cadastrado pela empresa que administra o sistema;
+
+**RF4**: O Sistema deve permitir ao usuário Auxiliar  alterar os seus próprios dados;
+
+**RF5**: O Sistema deve permitir ao usuário Auxiliar cadastrar e editar um usuário do tipo Dentista;
+
+**RF6**: O Sistema deve permitir ao usuário Auxiliar cadastrar e editar Clientes;
+
+**RF7**: O Sistema deve permitir ao usuário Auxiliar cadastrar, editar e cancelar Consultas;
+
+**RF8**: O Sistema não deve permitir o agendamento de duas Consultas no mesmo horário;
+
+**RF9**: O usuário Auxiliar pode imprimir uma Fatura relacionada a uma Consulta anteriormente cadastrada;
+
+**RF10**: O Sistema deve permitir ao usuário Dentista alterar os seus próprios dados;
+
+**RF11**: O Sistema deve permitir relacionar uma determinada Consulta a um Procedimento Geral ou a um dente específico do Cliente;
+
+**RF12**: O Sistema deve permitir ao usuário Dentista, editar uma consulta, associando a ela um comentário sobre o que foi realizado e o preço da Consulta;
+
+**RF13**: Cada Consulta do Cliente devem estar associadas a Procedimentos Gerais ou a Procedimentos por Dente;
+
+**RF14**: O Sistema deve permitir ao usuário Dentista ter acesso ao histórico de procedimentos gerais de um Cliente e também do histórico de procedimentos por dente;
+
+**RF15**: O Sistema deve permitir o envio de um e-mail, de maneira automática, a um Cliente 24 horas antes do agendamento da Consulta;
+
+**RF16**: O Sistema deve permitir ao Cliente confirmar e Cancelar uma Consulta por e-mail;
+
+**RF17**: O Sistema deve permitir aos usuários, Auxiliar e Dentistas, terem acesso ao faturamento total do Escritório, para um determinado período de tempo;
+
+**RF18**: O Sistema deve permitir aos usuários, Auxiliar e Dentistas, terem acesso ao faturamento total do Escritório, para um determinado período de tempo e para um determinado Cliente;
