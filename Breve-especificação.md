@@ -9,21 +9,21 @@ O sistema é um serviço online para administrar um escritório odontológico. E
 
 **RF1**: O sistema deve ser acessado através de um navegador web;
 
-**RF2**: O sistema deve permitir a criação de dois usuários por Escritório, um usuário Auxiliar e um usuário Dentista;
+**RF2**: O sistema deve permitir a criação de dois usuários por escritório, um usuário Escritório e um usuário Dentista;
 
-**RF3**: O usuário Auxiliar deve ser cadastrado pela empresa que administra o sistema;
+**RF3**: O usuário Escritório deve ser cadastrado pela empresa que administra o sistema;
 
-**RF4**: O Sistema deve permitir ao usuário Auxiliar  alterar os seus próprios dados;
+**RF4**: O Sistema deve permitir ao usuário Escritório alterar os seus próprios dados;
 
-**RF5**: O Sistema deve permitir ao usuário Auxiliar cadastrar e editar um usuário do tipo Dentista;
+**RF5**: O Sistema deve permitir ao usuário Escritório cadastrar e editar um usuário do tipo Dentista;
 
-**RF6**: O Sistema deve permitir ao usuário Auxiliar cadastrar e editar Clientes;
+**RF6**: O Sistema deve permitir ao usuário Escritório cadastrar e editar Clientes;
 
-**RF7**: O Sistema deve permitir ao usuário Auxiliar cadastrar, editar e cancelar Consultas;
+**RF7**: O Sistema deve permitir ao usuário Escritório cadastrar, editar e cancelar Consultas;
 
 **RF8**: O Sistema não deve permitir o agendamento de duas Consultas no mesmo horário;
 
-**RF9**: O usuário Auxiliar pode imprimir uma Fatura relacionada a uma Consulta anteriormente cadastrada;
+**RF9**: O usuário Escritório pode imprimir uma Fatura relacionada a uma Consulta anteriormente cadastrada;
 
 **RF10**: O Sistema deve permitir ao usuário Dentista alterar os seus próprios dados;
 
@@ -41,4 +41,4 @@ O sistema é um serviço online para administrar um escritório odontológico. E
 
 **RF17**: O Sistema deve permitir aos usuários, Auxiliar e Dentistas, terem acesso ao faturamento total do Escritório, para um determinado período de tempo;
 
-**RF18**: O Sistema deve permitir aos usuários, Auxiliar e Dentistas, terem acesso ao faturamento total do Escritório, para um determinado período de tempo e para um determinado Cliente;
+**RF18**: O Sistema deve permitir aos usuários, Escritório e Dentistas, terem acesso ao faturamento total do Escritório, para um determinado período de tempo e para um determinado Cliente;
