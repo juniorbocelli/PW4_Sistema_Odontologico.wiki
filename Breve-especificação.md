@@ -21,7 +21,7 @@ O sistema é um serviço online para administrar um escritório odontológico. E
 
 **RF7**: O Sistema deve permitir ao usuário Escritório cadastrar, editar e cancelar Consultas;
 
-**RF8**: 
+**RF8**: A duração das Consultas deve ser de 30 minutos;
 
 **RF9**: O Sistema não deve permitir o agendamento de duas Consultas no mesmo horário;
 
@@ -37,10 +37,12 @@ O sistema é um serviço online para administrar um escritório odontológico. E
 
 **RF15**: O Sistema deve permitir ao usuário Dentista ter acesso ao histórico de procedimentos gerais de um Cliente e também do histórico de procedimentos por dente;
 
-**RF16**: O Sistema deve permitir o envio de um e-mail, de maneira automática, a um Cliente 24 horas antes do agendamento da Consulta;
+**RF16**: O Sistema deve permitir o envio de um e-mail, de maneira automática, aos Clientes no dia da Consulta marcada;
 
-**RF17**: O Sistema deve permitir ao Cliente confirmar e Cancelar uma Consulta por e-mail;
+**RF17**: O Sistema deve permitir ao Cliente confirmar ou Cancelar uma Consulta por e-mail;
 
-**RF18**: O Sistema deve permitir aos usuários, Auxiliar e Dentistas, terem acesso ao faturamento total do Escritório, para um determinado período de tempo;
+**RF18**: O Sistema deve ter algum mecanismo que alerte o Cliente, até duas horas antes da consulta marcada;
 
-**RF19**: O Sistema deve permitir aos usuários, Escritório e Dentistas, terem acesso ao faturamento total do Escritório, para um determinado período de tempo e para um determinado Cliente;
+**RF19**: O Sistema deve permitir aos usuários, Auxiliar e Dentistas, terem acesso ao faturamento total do Escritório, para um determinado período de tempo;
+
+**RF20**: O Sistema deve permitir aos usuários, Escritório e Dentistas, terem acesso ao faturamento total do Escritório, para um determinado período de tempo e para um determinado Cliente;
