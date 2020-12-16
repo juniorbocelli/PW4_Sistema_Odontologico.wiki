@@ -21,24 +21,26 @@ O sistema é um serviço online para administrar um escritório odontológico. E
 
 **RF7**: O Sistema deve permitir ao usuário Escritório cadastrar, editar e cancelar Consultas;
 
-**RF8**: O Sistema não deve permitir o agendamento de duas Consultas no mesmo horário;
+**RF8**: 
 
-**RF9**: O usuário Escritório pode imprimir uma Fatura relacionada a uma Consulta anteriormente cadastrada;
+**RF9**: O Sistema não deve permitir o agendamento de duas Consultas no mesmo horário;
 
-**RF10**: O Sistema deve permitir ao usuário Dentista alterar os seus próprios dados;
+**RF10**: O usuário Escritório pode imprimir uma Fatura relacionada a uma Consulta anteriormente cadastrada;
 
-**RF11**: O Sistema deve permitir relacionar uma determinada Consulta a um Procedimento Geral ou a um dente específico do Cliente;
+**RF11**: O Sistema deve permitir ao usuário Dentista alterar os seus próprios dados;
 
-**RF12**: O Sistema deve permitir ao usuário Dentista, editar uma consulta, associando a ela um comentário sobre o que foi realizado e o preço da Consulta;
+**RF12**: O Sistema deve permitir relacionar uma determinada Consulta a um Procedimento Geral ou a um dente específico do Cliente;
 
-**RF13**: Cada Consulta do Cliente devem estar associadas a Procedimentos Gerais ou a Procedimentos por Dente;
+**RF13**: O Sistema deve permitir ao usuário Dentista, editar uma consulta, associando a ela um comentário sobre o que foi realizado e o preço da Consulta;
 
-**RF14**: O Sistema deve permitir ao usuário Dentista ter acesso ao histórico de procedimentos gerais de um Cliente e também do histórico de procedimentos por dente;
+**RF14**: Cada Consulta do Cliente devem estar associadas a Procedimentos Gerais ou a Procedimentos por Dente;
 
-**RF15**: O Sistema deve permitir o envio de um e-mail, de maneira automática, a um Cliente 24 horas antes do agendamento da Consulta;
+**RF15**: O Sistema deve permitir ao usuário Dentista ter acesso ao histórico de procedimentos gerais de um Cliente e também do histórico de procedimentos por dente;
 
-**RF16**: O Sistema deve permitir ao Cliente confirmar e Cancelar uma Consulta por e-mail;
+**RF16**: O Sistema deve permitir o envio de um e-mail, de maneira automática, a um Cliente 24 horas antes do agendamento da Consulta;
 
-**RF17**: O Sistema deve permitir aos usuários, Auxiliar e Dentistas, terem acesso ao faturamento total do Escritório, para um determinado período de tempo;
+**RF17**: O Sistema deve permitir ao Cliente confirmar e Cancelar uma Consulta por e-mail;
 
-**RF18**: O Sistema deve permitir aos usuários, Escritório e Dentistas, terem acesso ao faturamento total do Escritório, para um determinado período de tempo e para um determinado Cliente;
+**RF18**: O Sistema deve permitir aos usuários, Auxiliar e Dentistas, terem acesso ao faturamento total do Escritório, para um determinado período de tempo;
+
+**RF19**: O Sistema deve permitir aos usuários, Escritório e Dentistas, terem acesso ao faturamento total do Escritório, para um determinado período de tempo e para um determinado Cliente;
