@@ -47,3 +47,35 @@ Lembrar de mudar o os dados (e-mail e nome) para que os recursos de confirmaçã
     "phone": "",
     "cell": "(16) 99123-9505"
 }`
+
+**Dentes:**
+
+O cadastro dos dentes será feito pela empresa contratada, seguindo o padrão internacional:
+
+* https://pt.wikipedia.org/wiki/Nota%C3%A7%C3%A3o_dent%C3%A1ria_FDI
+* https://oodontoworld.wordpress.com/2019/01/14/nomenclatura-dos-dentes-denticao-permanente/
+
+A ideia é criar um componente usando um canvas para cadastrar consultas e procedimentos dentários.
+
+Vamos cadastrar somente um dos dentes para os testes:
+
+`{
+    "code": "11",
+    "name": "Incisivo central superior"
+}`
+
+**Procedimentos:**
+
+Existem dois tipos, os processos gerais e os relacionados a dentes (como está na especificação). Vamos cadastrar um de cada tipo:
+
+`{
+    "name": "Limpeza Bucal",
+    "price": "30,00",
+    "is_dental": false
+}`
+
+`{
+    "name": "Obturação",
+    "price": "100,00",
+    "is_dental": true
+}`
