@@ -33,3 +33,17 @@ De acordo com as especificações do sistema, quando o escritório odontológico
     "password": "teste123",
     "is_office": false
 }`
+
+**Clientes:**
+
+Lembrar de mudar o os dados (e-mail e nome) para que os recursos de confirmação por e-mail funcionem corretamente.
+
+`{
+    "cpf": "222.222.222-22",
+    "name": "José Paulo Bocelli Júnior",
+    "gender": "M",
+    "birth_date": "1982-06-06",
+    "mail": "junior.bocelli@aluno.ifsp.edu.br",
+    "phone": "",`
+    "cell": "(16) 99123-9505"
+}`
