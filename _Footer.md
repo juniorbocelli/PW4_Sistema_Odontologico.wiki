@@ -1,1 +1,1 @@
-Última atualização do documento: **16/12/2020**.
+Última atualização do documento: **18/12/2020**.
