@@ -2,7 +2,14 @@
 
 A maioria dos requisitos propostos no trabalho foram cumpridos e estão funcionando. A parte que ficou faltando nesta primeira entrega foi a parte dos relatórios, que nada mais é que duas rotas (mais 1 hora de trabalho, ou menos).
 
-Os testes devem ser feitos usando o Postman, prestando atenção no arquivo de rotas para saber para onde as requisições devem ser enviadas.
+Os testes devem ser feitos usando o **Postman**, prestando atenção no arquivo de rotas para saber para onde as requisições devem ser enviadas.
+
+Existem duas tarefas agendadas no **cron** do sistema:
+
+* Todos os dias, às 00:00, o sistema envia e-mails de confirmação de presença para todos os clientes com consultas agendadas naquele dia;
+* De 5 em 5 minutos, o sistema procura consultas que ocorrerão nas próximas 2 horas e envia um lembrete para o e-mail do cliente.
+
+Para testar o primeiro cron, não é necessário esperar até 00:00, basta alterar a configuração de horário (ver a documentação do pacote).
 
 ### Login e Dados de Sessão
 
@@ -96,3 +103,9 @@ O cadastro:
     "is_confirmed": false,
     "is_remember": false
 }`
+
+## Testando o login
+
+Para testar o login e a proteção de acesso as rotas do sistema, será necessário habilitar os middlewares desabilitados na hora do cadastro. Como é possível ver no arquivo de rotas (https://github.com/juniorbocelli/PW4_Sistema_Odontologico/blob/main/src/routes.js), temos duas rotas '/login', uma **GET**, que seria a página que exibiria o formulário de login e uma **POST**, que receberia os dados do formulário.
+
+Quando um login é feito com sucesso, o usuário é redirecionado para '/'. Caso tente acessar uma página protegida, será encaminhado para '/login'. Se inserir dados inválidos de login, o usuário permanece em '/login', mas uma mensagem de erro é exibida.
