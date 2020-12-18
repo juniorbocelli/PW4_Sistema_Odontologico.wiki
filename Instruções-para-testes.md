@@ -44,6 +44,6 @@ Lembrar de mudar o os dados (e-mail e nome) para que os recursos de confirmaçã
     "gender": "M",
     "birth_date": "1982-06-06",
     "mail": "junior.bocelli@aluno.ifsp.edu.br",
-    "phone": "",`
+    "phone": "",
     "cell": "(16) 99123-9505"
 }`
