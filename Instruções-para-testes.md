@@ -79,3 +79,20 @@ Existem dois tipos, os processos gerais e os relacionados a dentes (como está n
     "price": "100,00",
     "is_dental": true
 }`
+
+**Consultas**
+
+A consulta vai unir todas as outras entidades do sistema (com exceção os usuários). Infelizmente duas coisas importantes não puderam ser feitas por falta de tempo: impedir criação de consultas num mesmo horário e a criação de consultas com datas e horários pregressos a data e horário atual. São coisas que serão consertadas até a segunda entrega.
+
+O cadastro:
+
+`{
+    "time": "2020-12-18T08:00",
+    "value": "0,00",
+    "client_id": "1",
+    "procedure_id": "1",
+    "tooth_code": "11",
+    "is_paid": false,
+    "is_confirmed": false,
+    "is_remember": false
+}`
